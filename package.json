@@ -54,6 +54,6 @@
 		]
 	},
 	"dependencies": {
-		"@shelchin/svelte-i18n": "0.0.10-dev"
+		"@shelchin/svelte-i18n": "0.0.12-dev"
 	}
 }

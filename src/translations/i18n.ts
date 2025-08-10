@@ -4,7 +4,7 @@
  */
 
 import { registerBuiltInTranslations, createTypedI18n } from '@shelchin/svelte-i18n';
-import type { I18nInstance } from '@shelchin/svelte-i18n';
+import type { I18nInstance, I18nStore } from '@shelchin/svelte-i18n';
 
 import type { I18nPath } from '../types/app-i18n-generated.js';
 
@@ -64,7 +64,7 @@ const i18nConfig = {
 };
 
 // Create and initialize i18n instance
-function createI18nInstance() {
+function createI18nInstance(): I18nStore {
 	const instance = setupI18n(i18nConfig);
 
 	// Load built-in translations synchronously

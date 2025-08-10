@@ -11,8 +11,9 @@
 
 	// Immediately sync locale on client side during hydration
 	// This must happen synchronously to prevent flash
+	console.log({ abc: i18n.locales, isInitialized }, i18n.locale, data.locale);
 	if (typeof window !== 'undefined' && !isInitialized) {
-		if (data.locale && i18n.locales.includes(data.locale)) {
+		if (data.locale) {
 			if (i18n.locale !== data.locale) {
 				console.log(
 					'[Client] Immediate sync - setting locale from:',

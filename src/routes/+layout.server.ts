@@ -5,10 +5,20 @@ export const load: LayoutServerLoad = async ({ cookies }) => {
 	// Debug: Check what cookies we receive
 	const cookieValue = cookies.get('i18n-locale');
 
-	// Use the global i18n instance and update its locale for this request
-	// serverLoad will update the instance's currentLocale
+	console.log('[Server] Before serverLoad - locale:', i18n.locale, 'locales:', i18n.locales);
+
+	// Pass fetch to serverLoad so it can load auto-discovered translations
+	// serverLoad will update the instance's currentLocale and load translations
 	await i18n.serverLoad(cookies);
-	console.log('i18n.locale after serverLoad:', i18n.locale, 'cookie was:', cookieValue);
+
+	console.log(
+		'[Server] After serverLoad - locale:',
+		i18n.locale,
+		'locales:',
+		i18n.locales,
+		'cookie was:',
+		cookieValue
+	);
 
 	// Return the current locale to the client
 	// i18n.locale should now be updated by serverLoad

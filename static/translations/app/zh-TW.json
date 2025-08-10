@@ -1,0 +1,113 @@
+{
+  "_meta": {
+    "code": "zh-TW",
+    "name": "繁體中文",
+    "englishName": "Traditional Chinese",
+    "direction": "ltr",
+    "flag": "🇹🇼"
+  },
+  "hero": {
+    "title": "強大的 SvelteKit 國際化方案",
+    "subtitle": "類型安全、功能豐富的國際化庫，零配置即可使用",
+    "getStarted": "開始使用",
+    "viewDocs": "檢視文件",
+    "currentLanguage": "語言"
+  },
+  "features": {
+    "title": "為什麼選擇 @shelchin/svelte-i18n？",
+    "subtitle": "現代國際化所需的一切功能",
+    "typeScript": {
+      "title": "型別安全",
+      "description": "完整的 TypeScript 支援，為所有翻譯鍵自動產生類型"
+    },
+    "performance": {
+      "title": "性能優先",
+      "description": "懶加載、程式碼分割和優化的包大小"
+    },
+    "formatting": {
+      "title": "豐富的格式化",
+      "description": "內建日期、數字、貨幣等格式化器"
+    },
+    "ssr": {
+      "title": "SSR 就緒",
+      "description": "完美支援 SvelteKit 的伺服器端渲染"
+    },
+    "autoDiscovery": {
+      "title": "自動發現",
+      "description": "無需重新編譯即可添加翻譯 - 適用於應用和套件"
+    },
+    "namespaces": {
+      "title": "命名空間隔離",
+      "description": "在套件和庫之間隔離翻譯"
+    }
+  },
+  "demo": {
+    "title": "即時演示",
+    "subtitle": "即時體驗各項功能",
+    "basic": {
+      "title": "基礦翻譯",
+      "hello": "你好，{name}！",
+      "welcome": "歡迎使用我們的應用",
+      "userCount": {
+        "count": "沒有使用者在線|一個使用者在線|{count} 個使用者在線"
+      },
+      "tryIt": "嘗試更改名稱："
+    },
+    "formatting": {
+      "title": "進階格式化",
+      "dateLabel": "日期",
+      "timeLabel": "時間",
+      "numberLabel": "數字",
+      "currencyLabel": "貨幣",
+      "percentLabel": "百分比",
+      "relativeTimeLabel": "相對時間",
+      "listLabel": "清單",
+      "examples": {
+        "short": "簡短",
+        "long": "完整",
+        "full": "詳細"
+      }
+    },
+    "switchLanguage": "切換語言",
+    "currentLocale": "當前：{locale}"
+  },
+  "code": {
+    "title": "程式碼範例",
+    "subtitle": "看看使用有多簡單",
+    "basic": "基礎用法",
+    "formatting": "格式化",
+    "typescript": "TypeScript 支援",
+    "copy": "複製",
+    "copied": "已複製！"
+  },
+  "installation": {
+    "title": "快速安裝",
+    "subtitle": "5分鐘內即可開始使用",
+    "step1": {
+      "title": "安裝包",
+      "description": "將 @shelchin/svelte-i18n 添加到專案中"
+    },
+    "step2": {
+      "title": "設置配置",
+      "description": "配置 i18n 和您的翻譯"
+    },
+    "step3": {
+      "title": "開始使用",
+      "description": "在元件中導入並使用"
+    }
+  },
+  "stats": {
+    "languages": "支援的語言",
+    "downloads": "每週下載量",
+    "size": "封包大小",
+    "rating": "GitHub 星數"
+  },
+  "footer": {
+    "madeWith": "用心製作",
+    "by": "由 Svelte 社群",
+    "license": "MIT 許可證",
+    "github": "GitHub",
+    "npm": "NPM 套件",
+    "docs": "文件"
+  }
+}

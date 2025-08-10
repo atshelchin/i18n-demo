@@ -1,0 +1,113 @@
+{
+	"_meta": {
+		"name": "English",
+		"englishName": "English",
+		"direction": "ltr",
+		"flag": "🇬🇧",
+		"code": "en"
+	},
+	"hero": {
+		"title": "Powerful i18n for SvelteKit",
+		"subtitle": "Type-safe, feature-rich internationalization with zero configuration",
+		"getStarted": "Get Started",
+		"viewDocs": "View Documentation",
+		"currentLanguage": "Language"
+	},
+	"features": {
+		"title": "Why Choose @shelchin/svelte-i18n?",
+		"subtitle": "Everything you need for modern internationalization",
+		"typeScript": {
+			"title": "Type-Safe",
+			"description": "Full TypeScript support with auto-generated types for all translation keys"
+		},
+		"performance": {
+			"title": "Performance First",
+			"description": "Lazy loading, code splitting, and optimized bundle size"
+		},
+		"formatting": {
+			"title": "Rich Formatting",
+			"description": "Built-in formatters for dates, numbers, currencies, and more"
+		},
+		"ssr": {
+			"title": "SSR Ready",
+			"description": "Perfect support for SvelteKit's server-side rendering"
+		},
+		"autoDiscovery": {
+			"title": "Auto-Discovery",
+			"description": "Add translations without recompiling - works for both apps and packages"
+		},
+		"namespaces": {
+			"title": "Namespace Isolation",
+			"description": "Isolate translations between packages and libraries"
+		}
+	},
+	"demo": {
+		"title": "Live Demo",
+		"subtitle": "Experience the features in real-time",
+		"basic": {
+			"title": "Basic Translation",
+			"hello": "Hello, {name}!",
+			"welcome": "Welcome to our application",
+			"userCount": {
+				"count": "{count} user online|{count} users online"
+			},
+			"tryIt": "Try changing the name:"
+		},
+		"formatting": {
+			"title": "Advanced Formatting",
+			"dateLabel": "Date",
+			"timeLabel": "Time",
+			"numberLabel": "Number",
+			"currencyLabel": "Currency",
+			"percentLabel": "Percentage",
+			"relativeTimeLabel": "Relative Time",
+			"listLabel": "List",
+			"examples": {
+				"short": "Short",
+				"long": "Long",
+				"full": "Full"
+			}
+		},
+		"switchLanguage": "Switch Language",
+		"currentLocale": "Current: {locale}"
+	},
+	"code": {
+		"title": "Code Examples",
+		"subtitle": "See how easy it is to use",
+		"basic": "Basic Usage",
+		"formatting": "Formatting",
+		"typescript": "TypeScript Support",
+		"copy": "Copy",
+		"copied": "Copied!"
+	},
+	"installation": {
+		"title": "Quick Installation",
+		"subtitle": "Get started in under 5 minutes",
+		"step1": {
+			"title": "Install Package",
+			"description": "Add @shelchin/svelte-i18n to your project"
+		},
+		"step2": {
+			"title": "Setup Configuration",
+			"description": "Configure i18n with your translations"
+		},
+		"step3": {
+			"title": "Start Using",
+			"description": "Import and use in your components"
+		}
+	},
+	"stats": {
+		"languages": "Languages Supported",
+		"downloads": "Weekly Downloads",
+		"size": "Bundle Size",
+		"rating": "GitHub Stars"
+	},
+	"footer": {
+		"madeWith": "Made with",
+		"by": "by the Svelte community",
+		"license": "MIT License",
+		"github": "GitHub",
+		"npm": "NPM Package",
+		"docs": "Documentation"
+	}
+}

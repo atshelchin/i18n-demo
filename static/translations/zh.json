@@ -1,0 +1,10 @@
+{
+    "_meta": {
+        "code": "zh",
+        "name": "中文",
+        "englishName": "Chinese",
+        "direction": "ltr",
+        "flag": "🇨🇳"
+    },
+    "title": "欢迎来到 sveltekit"
+}

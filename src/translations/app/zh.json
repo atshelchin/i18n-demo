@@ -1,0 +1,113 @@
+{
+	"_meta": {
+		"code": "zh",
+		"name": "中文",
+		"englishName": "Chinese",
+		"direction": "ltr",
+		"flag": "🇨🇳"
+	},
+	"hero": {
+		"title": "强大的 SvelteKit 国际化方案",
+		"subtitle": "类型安全、功能丰富的国际化库，零配置即可使用",
+		"getStarted": "开始使用",
+		"viewDocs": "查看文档",
+		"currentLanguage": "语言"
+	},
+	"features": {
+		"title": "为什么选择 @shelchin/svelte-i18n？",
+		"subtitle": "现代国际化所需的一切功能",
+		"typeScript": {
+			"title": "类型安全",
+			"description": "完整的 TypeScript 支持，为所有翻译键自动生成类型"
+		},
+		"performance": {
+			"title": "性能优先",
+			"description": "懒加载、代码分割和优化的包大小"
+		},
+		"formatting": {
+			"title": "丰富的格式化",
+			"description": "内置日期、数字、货币等格式化器"
+		},
+		"ssr": {
+			"title": "SSR 就绪",
+			"description": "完美支持 SvelteKit 的服务器端渲染"
+		},
+		"autoDiscovery": {
+			"title": "自动发现",
+			"description": "无需重新编译即可添加翻译 - 适用于应用和包"
+		},
+		"namespaces": {
+			"title": "命名空间隔离",
+			"description": "在包和库之间隔离翻译"
+		}
+	},
+	"demo": {
+		"title": "实时演示",
+		"subtitle": "实时体验各项功能",
+		"basic": {
+			"title": "基础翻译",
+			"hello": "你好，{name}！",
+			"welcome": "欢迎使用我们的应用",
+			"userCount": {
+				"count": "没有用户在线|一个用户在线|{count} 个用户在线"
+			},
+			"tryIt": "尝试更改名称："
+		},
+		"formatting": {
+			"title": "高级格式化",
+			"dateLabel": "日期",
+			"timeLabel": "时间",
+			"numberLabel": "数字",
+			"currencyLabel": "货币",
+			"percentLabel": "百分比",
+			"relativeTimeLabel": "相对时间",
+			"listLabel": "列表",
+			"examples": {
+				"short": "简短",
+				"long": "完整",
+				"full": "详细"
+			}
+		},
+		"switchLanguage": "切换语言",
+		"currentLocale": "当前：{locale}"
+	},
+	"code": {
+		"title": "代码示例",
+		"subtitle": "看看使用有多简单",
+		"basic": "基础用法",
+		"formatting": "格式化",
+		"typescript": "TypeScript 支持",
+		"copy": "复制",
+		"copied": "已复制！"
+	},
+	"installation": {
+		"title": "快速安装",
+		"subtitle": "5分钟内即可开始使用",
+		"step1": {
+			"title": "安装包",
+			"description": "将 @shelchin/svelte-i18n 添加到项目中"
+		},
+		"step2": {
+			"title": "设置配置",
+			"description": "配置 i18n 和您的翻译"
+		},
+		"step3": {
+			"title": "开始使用",
+			"description": "在组件中导入并使用"
+		}
+	},
+	"stats": {
+		"languages": "支持的语言",
+		"downloads": "每周下载量",
+		"size": "包大小",
+		"rating": "GitHub Stars"
+	},
+	"footer": {
+		"madeWith": "用心制作",
+		"by": "by Svelte 社区",
+		"license": "MIT 许可证",
+		"github": "GitHub",
+		"npm": "NPM 包",
+		"docs": "文档"
+	}
+}

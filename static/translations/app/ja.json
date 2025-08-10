@@ -1,0 +1,113 @@
+{
+  "_meta": {
+    "code": "ja",
+    "name": "日本語",
+    "englishName": "Japanese",
+    "direction": "ltr",
+    "flag": "🇯🇵"
+  },
+  "hero": {
+    "title": "SvelteKit 向けの強力な i18n",
+    "subtitle": "ゼロ構成で、型安全で機能豊富な国際化",
+    "getStarted": "開始する",
+    "viewDocs": "ドキュメントを表示",
+    "currentLanguage": "言語"
+  },
+  "features": {
+    "title": "@shelchin/svelte-i18n を選ぶ理由は？",
+    "subtitle": "現代の国際化に必要なすべて",
+    "typeScript": {
+      "title": "型安全",
+      "description": "すべての翻訳キーに対して自動生成された型を備えた完全な TypeScript サポート"
+    },
+    "performance": {
+      "title": "パフォーマンス第一",
+      "description": "遅延読み込み、コード分割、最適化されたバンドルサイズ"
+    },
+    "formatting": {
+      "title": "豊かな書式",
+      "description": "日付、数字、通貨などの組み込みフォーマッタ"
+    },
+    "ssr": {
+      "title": "SSR 準備完了",
+      "description": "SvelteKit のサーバーサイドレンダリングに完璧なサポート"
+    },
+    "autoDiscovery": {
+      "title": "自動検出",
+      "description": "再コンパイルなしで翻訳を追加 - アプリケーションとパッケージの両方で機能します"
+    },
+    "namespaces": {
+      "title": "名前空間の分離",
+      "description": "パッケージとライブラリ間の翻訳を分離します。"
+    }
+  },
+  "demo": {
+    "title": "ライブデモ",
+    "subtitle": "リアルタイムで機能を体験してください。",
+    "basic": {
+      "title": "基本的な翻訳",
+      "hello": "こんにちは、{name}さん！",
+      "welcome": "当社のアプリケーションへようこそ",
+      "userCount": {
+        "count": "{count}人のユーザーがオンラインです"
+      },
+      "tryIt": "名前を変更してみてください。"
+    },
+    "formatting": {
+      "title": "高度な書式設定",
+      "dateLabel": "日付",
+      "timeLabel": "時間",
+      "numberLabel": "数値",
+      "currencyLabel": "通貨",
+      "percentLabel": "パーセンテージ",
+      "relativeTimeLabel": "相対時間",
+      "listLabel": "リスト",
+      "examples": {
+        "short": "短",
+        "long": "長さ",
+        "full": "完全"
+      }
+    },
+    "switchLanguage": "言語を切り替える",
+    "currentLocale": "現在の言語設定：{locale}"
+  },
+  "code": {
+    "title": "コード例",
+    "subtitle": "使いやすさを確認してください。",
+    "basic": "基本的な使用法",
+    "formatting": "フォーマット",
+    "typescript": "TypeScript サポート",
+    "copy": "コピー",
+    "copied": "コピーしました！"
+  },
+  "installation": {
+    "title": "迅速なインストール",
+    "subtitle": "5 分以内に始めましょう。",
+    "step1": {
+      "title": "パッケージをインストール",
+      "description": "プロジェクトに@shelchin/svelte-i18n を追加してください。"
+    },
+    "step2": {
+      "title": "設定構成",
+      "description": "翻訳を使用して i18n を設定してください。"
+    },
+    "step3": {
+      "title": "開始する",
+      "description": "コンポーネントにインポートして使用してください。"
+    }
+  },
+  "stats": {
+    "languages": "サポートされている言語",
+    "downloads": "週間ダウンロード数",
+    "size": "バンドルサイズ",
+    "rating": "GitHub スター"
+  },
+  "footer": {
+    "madeWith": "作成者：",
+    "by": "Svelte コミュニティによって",
+    "license": "MIT ライセンス",
+    "github": "GitHub",
+    "npm": "NPM パッケージ",
+    "docs": "ドキュメンテーション"
+  }
+}

@@ -1,6 +1,8 @@
 {
-  "availableLanguages": [
-    "en",
-    "zh"
-  ]
+  "autoDiscovery": {
+    "app": [
+      "ja"
+    ],
+    "packages": {}
+  }
 }

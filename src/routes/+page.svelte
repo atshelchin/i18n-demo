@@ -1,8 +1,6 @@
 <script lang="ts">
 	import { LanguageSwitcher } from '@shelchin/svelte-i18n';
-	import { getI18n } from '../translations/i18n';
-
-	const i18n = getI18n();
+	import { i18n } from '../translations/i18n';
 
 	// Demo states
 	let userName = $state('World');

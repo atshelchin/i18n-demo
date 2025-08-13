@@ -1,50 +1,76 @@
 <script lang="ts">
 	import '../app.css';
 	import { onMount } from 'svelte';
+	import { setupI18nClient, initI18nOnMount ,initI18n} from '@shelchin/svelte-i18n';
 	import { i18n } from '../translations/i18n.js';
 	import type { LayoutData } from './$types.js';
 
 	let { children, data } = $props<{ children: import('svelte').Snippet; data: LayoutData }>();
 
-	let isInitialized = false;
-	console.log('layout.sevelte', { data });
+	// Setup i18n synchronously to prevent flash during hydration
+	let isReady = $state(
+		setupI18nClient(i18n, data, {
+			defaultLocale: i18n.locale
+		})
+	);
 
-	// Immediately sync locale on client side during hydration
-	// This must happen synchronously to prevent flash
-	console.log({ abc: i18n.locales, isInitialized }, i18n.locale, data.locale);
-	if (typeof window !== 'undefined' && !isInitialized) {
-		if (data.locale) {
-			if (i18n.locale !== data.locale) {
-				console.log(
-					'[Client] Immediate sync - setting locale from:',
-					i18n.locale,
-					'to:',
-					data.locale
-				);
-				// Set the server-determined locale immediately
-				// Use synchronous method to prevent delay
-				i18n.setLocaleSync(data.locale);
-			}
-		}
-		isInitialized = true;
-	}
-
-	// On client side, load additional translations (auto-discovery)
+	// Handle client-side initialization
 	onMount(async () => {
-		// Load auto-discovered translations
-		// Pass the server locale to maintain it
-		await i18n.clientLoad({ initialLocale: data.locale });
+		await initI18nOnMount(i18n, data, {
+			initFunction: async (inst) => {
+				await initI18n(inst);
+			},
+			defaultLocale: i18n.locale
+		});
+		// Set ready after initialization
+		if (!isReady) {
+			isReady = true;
+		}
 	});
 </script>
 
-<div class="app">
-	{@render children()}
-</div>
+{#if isReady}
+	<div class="app">
+		{@render children()}
+	</div>
+{:else}
+	<!-- Loading state to prevent flash -->
+	<div class="app loading">
+		<div class="loading-container">
+			<div class="loading-spinner"></div>
+		</div>
+	</div>
+{/if}
 
 <style>
 	.app {
 		min-height: 100vh;
 		display: flex;
 		flex-direction: column;
+	}
+
+	.loading-container {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		height: 100vh;
+	}
+
+	.loading-spinner {
+		width: 40px;
+		height: 40px;
+		border: 4px solid #f3f3f3;
+		border-top: 4px solid #3498db;
+		border-radius: 50%;
+		animation: spin 1s linear infinite;
+	}
+
+	@keyframes spin {
+		0% {
+			transform: rotate(0deg);
+		}
+		100% {
+			transform: rotate(360deg);
+		}
 	}
 </style>
